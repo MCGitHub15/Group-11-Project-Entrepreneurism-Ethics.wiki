@@ -12,11 +12,13 @@
 * Implement an event registration system that automates check-in and event handling.
 
 2. Improve Communication with Members
-* Create a monthly or bi-weekly newsletter of upcoming events and/or activities.
+* Create a weekly, bi-weekly, or monthly newsletter of upcoming events and/or activities from a club.
+* When events or activities are created, allow leaders of clubs to notify members.
 
 3. Improve Facility Utilization
 * Allow for members to book rooms and/or spaces for a certain period of time.
-* Conduct surveys to members to gather feedback on utilizes and amenities when on-site. 
+* Conduct surveys to members to gather feedback on utilizes and amenities when on-site.
+* Allow for members to request utilities, when possible, for loans or rental.
 
 ## Metrics
 1. Streamline Event Management
