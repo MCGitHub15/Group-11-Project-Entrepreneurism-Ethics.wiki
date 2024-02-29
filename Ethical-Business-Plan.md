@@ -30,8 +30,7 @@
 * Achieve a 25% increase in user activity.
 
 3. Improve Facility Utilization
-*
-*
+* Achieve a 25-35% or more increase in utilization of facilities.
 
 ## Ethical Impact(s)/Issue(s)
 
