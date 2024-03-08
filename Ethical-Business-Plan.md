@@ -41,6 +41,20 @@ As we embark on this journey, two key questions guide our startup's choices:
 * Achieve a 25-35% or more increase in utilization of facilities.
 
 ## Ethical Impact(s)/Issue(s)
+Privacy Concerns: registration system involves handing personal information such as names, contact details, and maybe payment information.
 
+Access: registration system might be difficult for certain individuals that can't access it, or face a barriers in using the system.
+
+Privacy and Consent: sending newsletters and notifications requires the use of member's contact information, there has to be consent in order to send.
+
+information Accuracy: Information send to members can be not accurate or up-to-date.
+
+Inclusivity: some members might have disabilities or there is a language barriers. which can make it hard for them to understand or communicate.
+
+Unfair Access: there might be favoritism or bias when booking a room or space allocation.
+
+Resource Allocation: there can be conflicts or unfair treatment with requesting utilities or rentals.
+
+Environmental Impact: not minimizing energy consumption or waste Management, bad for the our ecological footprint.
 
 ## Ethical Safeguards
