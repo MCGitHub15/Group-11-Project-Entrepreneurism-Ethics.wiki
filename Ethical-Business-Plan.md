@@ -1,6 +1,8 @@
 # Company Name 
 **ClubHub LLC.**
 
+![image](https://github.com/MCGitHub15/Group-11-Project-Entrepreneurism-Ethics/assets/38741188/38503877-b989-4086-8c87-1f90716b8c6d)
+
 # Long-Term Vision Statement
 With ClubHub LLC, we change the club management space by deploying a fully digital platform that expedites user experiences while tremendously improving some of the time-consuming administrative tasks. We are reconstructing the operation ways of traditional clubs with our holistic technological solution that increases efficiency and accessibility for both users and administrators.
 
