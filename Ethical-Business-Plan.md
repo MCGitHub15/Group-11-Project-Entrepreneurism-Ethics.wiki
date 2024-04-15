@@ -18,13 +18,13 @@ As we embark on this journey, two key questions guide our startup's choices:
 
 
 ## OKRs
-1. Streamline Event Management:
+1. Streamline Event Management:<br>
 Implement an event registration system that automates check-in and event handling. This includes building software that has built-in tools such as scheduling, tasks, and calendars. These tools include data and analytics that can handle spending and budgeting when making these events. Some advantages may include customization such as social media and email integration.  
 
-2. Improve Communication with Members:
+2. Improve Communication with Members:<br>
 By streamlining event management, our software can create a weekly, bi-weekly, or monthly newsletter of upcoming events and/or activities from a club. Not only can emails be sent out to registered members, with social media integration. With social media integration, when the event goes live and looking for members, it can create a post for you about the event. For advanced users, it can handle the brand's landing page including the event logo and landing page to sign up. When events or activities are created, allow leaders of clubs to notify members.
 
-3. Improve Facility Utilization
+3. Improve Facility Utilization:<br>
 Allow for members to book rooms and/or spaces for a certain period of time. Implementation of an automatized booking system so members, organizers, hosts, and guests are able to rooms or spaces during specific time slots. To book a facility, we are required to ask for the location, data, and time of the reservation. Along with facility utilization, we will be sending out periodic surveys to members to gather feedback on utilizes and amenities when on-site. This will happen after their visit to one of our facilities or a day after the visit. This will help us better understand member and quest preferences, complaints, issues, and suggestions. By utilizing this data, ClubHub LLC. can use this as a guide to improving and enhancing member satisfaction. When in one of our facilities, we allow members to request utilities, when possible, for loans or rentals. Members should be given the option to request utilities such as equipment, tools, or other resources when needed. This helps users streamline the loans or rentals during their stay to ensure that utilities are properly given and returned. 
 
 ## Metrics
