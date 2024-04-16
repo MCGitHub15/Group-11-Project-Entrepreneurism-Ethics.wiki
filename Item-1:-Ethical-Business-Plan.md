@@ -1,9 +1,9 @@
-# Company Name 
+# A. Company Name 
 **ClubHub LLC.**
 
 ![image](https://github.com/MCGitHub15/Group-11-Project-Entrepreneurism-Ethics/assets/38741188/38503877-b989-4086-8c87-1f90716b8c6d)
 
-# Long-Term Vision Statement
+# B. Long-Term Vision Statement
 With ClubHub LLC, we change the club management space by deploying a fully digital platform that expedites user experiences while tremendously improving some of the time-consuming administrative tasks. We are reconstructing the operation ways of traditional clubs with our holistic technological solution that increases efficiency and accessibility for both users and administrators.
 
 First-hand experience at a snooker club gave us this brainwave for ClubHub LLC, since there were no efficient digital management systems put in place. This experience helped us realize the need for improvement, which laid the groundwork for us to work on building a solution that integrates traditional practices of clubs with modern-era technological advancements. The birth of ClubHub LLC was inspired by the vision to address the real world in its very nature and be able to address practically its challenges for the real challenges that club administrators and users were facing.
@@ -14,10 +14,10 @@ As we embark on this journey, two key questions guide our startup's choices:
 1. How can ClubHub LLC leverage technology to revolutionize club management and enhance user experiences?
 2. What innovative features and functionalities will engage users and streamline administrative tasks, ultimately driving the success and sustainability of our platform?
 
-# Strategy with Ethical Impacts AND Ethical Safeguards
+# C. Strategy with Ethical Impacts AND Ethical Safeguards
 
 
-## OKRs
+## C1. OKRs
 1. Streamline Event Management:<br>
 Implement an event registration system that automates check-in and event handling. This includes building software that has built-in tools such as scheduling, tasks, and calendars. These tools include data and analytics that can handle spending and budgeting when making these events. Some advantages may include customization such as social media and email integration.  
 
@@ -27,7 +27,7 @@ By streamlining event management, our software can create a weekly, bi-weekly, o
 3. Improve Facility Utilization:<br>
 Allow for members to book rooms and/or spaces for a certain period of time. Implementation of an automatized booking system so members, organizers, hosts, and guests are able to rooms or spaces during specific time slots. To book a facility, we are required to ask for the location, data, and time of the reservation. Along with facility utilization, we will be sending out periodic surveys to members to gather feedback on utilizes and amenities when on-site. This will happen after their visit to one of our facilities or a day after the visit. This will help us better understand member and quest preferences, complaints, issues, and suggestions. By utilizing this data, ClubHub LLC. can use this as a guide to improving and enhancing member satisfaction. When in one of our facilities, we allow members to request utilities, when possible, for loans or rentals. Members should be given the option to request utilities such as equipment, tools, or other resources when needed. This helps users streamline the loans or rentals during their stay to ensure that utilities are properly given and returned. 
 
-## Metrics
+## C2. Metrics
 1. Streamline Event Management
 * Achieve a 90% satisfaction rate from event organizers.
 * Reduce event planning time by 20% through better coordination.
@@ -39,7 +39,7 @@ Allow for members to book rooms and/or spaces for a certain period of time. Impl
 3. Improve Facility Utilization
 * Achieve a 25-35% or more increase in utilization of facilities.
 
-## Ethical Impact(s)/Issue(s)
+## C3. Ethical Impact(s)/Issue(s)
 Privacy Concerns: registration system involves handing personal information such as names, contact details, and maybe payment information.
 
 Access: registration system might be difficult for certain individuals that can't access it, or face a barriers in using the system.
@@ -56,7 +56,7 @@ Resource Allocation: there can be conflicts or unfair treatment with requesting 
 
 Environmental Impact: not minimizing energy consumption or waste Management, bad for the our ecological footprint.
 
-## Ethical Safeguards
+## C4. Ethical Safeguards
 Privacy concern:
 1. Implement data encryption protocols to make sure the security of personal information in the transmission and storage process.
 2. Create authentication and access mechanisms to make only authorized person can access specific data.
