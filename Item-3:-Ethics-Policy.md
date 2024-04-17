@@ -10,4 +10,24 @@
 * Innovation and Improvement: We will continue to develop new ways and procedures to ensure that the company continues the following above. This includes updating policies, terms of service, code of conduct, and training to ensure that everyone follows our ethics. We encourage our employees and users to foster new innovations and ideas. 
 
 # B. Board
+**1. Tristan Harris**
+
+<img src="https://github.com/MCGitHub15/Group-11-Project-Entrepreneurism-Ethics/blob/main/trist.jpeg" width="150" height="150">
+
+
+Tristan Harris has become rather notorious for his loud critique of how tech industries are playing with human psychology, particularly social media networks. Tristan Harris is a former design ethicist at Google and co-founder of the Center for Humane Technology, realigning technology with humanity. Tristan Harris would bring a ton of knowledge and experience regarding the ethical design in tech world to ClubHub. The insight—that his expertise in understanding the impact of technology on human behavior and society would guide our efforts in creating a platform that enhances user experiences without compromising ethical standards or manipulative practices.
+
+**2. Joy Buolamwini**
+
+<img src="https://github.com/MCGitHub15/Group-11-Project-Entrepreneurism-Ethics/blob/main/Joy.jpeg" width="150" height="150">
+
+Joy Buolamwini is a Ghanaian-American computer scientist and digital activist based at the MIT Media Lab. She is an advocate for bias-free algorithms and founder of the Algorithmic Justice League, which has the goal of focusing on bias in algorithms and, in particular, the type of algorithms that face detection software uses. Vast experience of Joy in AI Ethics, with special reference to her research in the area of social implications of algorithmic bias, shall bring a lot of value to ClubHub in our struggle with deploying fair and unbiased algorithms. This would, in fact, further cement our surety of staying on track to help our technological solutions remain within the domain of principles of justice and equity.
+
+**3. Guy Kawasaki**
+
+<img src="https://github.com/MCGitHub15/Group-11-Project-Entrepreneurism-Ethics/blob/main/Guy.webp" width="150" height="150">
+
+Guy Kawasaki is an author, seasoned tech marketer, and venture capitalist from Silicon Valley. Previously, he was the chief evangelist of Apple and an advisor to the Motorola Business Unit of Google. He comes from a very strong marketing background of innovative technologies. The robust marketing and the promotion of technology products background of Guy will strongly be part and parcel of ClubHub. His expertise will light our marketing strategies to be effective and, at the same time, ethical; congruent with our core value in the establishment and reinforcement of a trustworthy and relatable brand.
+
+
 
