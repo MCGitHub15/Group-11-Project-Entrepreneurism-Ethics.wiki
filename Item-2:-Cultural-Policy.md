@@ -1,4 +1,4 @@
-# Core Values
+# A. Core Values
 ClubHub LLC is built upon the core values encapsulated in the acronym C.L.E.A.R:
 * **Community:** We ensure a sense of community by uniting club members and administrators on a simplified digital platform.
 * **Leadership:** As pioneers in the club management digital space, we lead with innovation and efficiency.
@@ -10,11 +10,11 @@ ClubHub LLC is dedicated to redefining the club management experience. Our digit
 
 
 
-# Motivation
+# B. Motivation
 Our team’s passion is rooted in enhancing the club experience through technological innovation. We always vet and discuss emerging digital solutions, inspired by our own experience of inefficient club management systems. We target the gap left out by traditional practices of a club and those of the modern digitized era—ensuring experience and inclusivity improvement for all members. This is what drives ClubHub LLC—devotion to our core values and firm commitment to service delivery of the highest excellence. The challenge before us is to meet the expectations of our customers and, in turn, provide them with the best club management services.
 
 
-# Summary
+# C. Summary
 
 1. Innovation
 2. Efficiency
