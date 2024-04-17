@@ -1,4 +1,4 @@
-# Core Items
+# A. Core Items
 * Integrity and Responsibility: We will be honest and responsible with our customers and employees on actions and policies. We use our Core Values as a way to conduct ourselves and the business as a whole. We encourage our employees and customers to hold us accountable when we do not follow them. Training and procedures are given to all employees to report and address any issues that may arise over time.  
 
 * Accessibility and Inclusion: We as a company strive to ensure that all users have the necessary tools and products available. We are committed to providing accommodations to everyone including disabled individuals and non-English speakers. We want to ensure that our digital platform can cater to diverse needs that everyone may have. 
@@ -9,5 +9,5 @@
 
 * Innovation and Improvement: We will continue to develop new ways and procedures to ensure that the company continues the following above. This includes updating policies, terms of service, code of conduct, and training to ensure that everyone follows our ethics. We encourage our employees and users to foster new innovations and ideas. 
 
-# Board
+# B. Board
 
