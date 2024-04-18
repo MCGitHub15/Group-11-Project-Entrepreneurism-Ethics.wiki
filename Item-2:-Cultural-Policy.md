@@ -11,7 +11,7 @@ ClubHub LLC is dedicated to redefining the club management experience. Our digit
 
 
 # B. Motivation
-Our team’s passion is rooted in enhancing the club experience through technological innovation. We always vet and discuss emerging digital solutions, inspired by our own experience of inefficient club management systems. We target the gap left out by traditional practices of a club and those of the modern digitized era—ensuring experience and inclusivity improvement for all members. This is what drives ClubHub LLC—devotion to our core values and firm commitment to service delivery of the highest excellence. The challenge before us is to meet the expectations of our customers and, in turn, provide them with the best club management services.
+Our team’s passion is rooted in enhancing the club experience through technological innovation. We always vet and discuss emerging digital solutions, inspired by our own experience of inefficient club management systems. We target the gap left out by traditional practices of a club and those of the modern digitized era—ensuring experience and inclusivity improvement for all members. This is what drives ClubHub LLC—devotion to our core values and a firm commitment to service delivery of the highest excellence. The challenge before us is to meet the expectations of our customers and, in turn, provide them with the best club management services.
 
 
 # C. Summary
