@@ -37,10 +37,10 @@ For the goal of streamlining event management, ClubHub LLC would like 90% of the
 To improve communication with our members, we would like to achieve a 60% increase in emails being opened by members and organizers. These emails range will from newsletters, event invitations, and regular feedback forms. To achieve this, we will create appealing subject lines that are clear concise tailored to consumers, and send out weekly or monthly emails. Email marketing software will be used to implement images, graphics, videos, and call-to-action buttons such as Register, Learn More, and Provide Feedback to achieve an additional 25% increase in user activity.
 
 3. Improve Facility Utilization
-* Achieve a 25-35% or more increase in utilization of facilities.
+For the goal of improving facility utilization, ClubHub LLC would like to achieve a 25% or more increase in utilization of facilities. Using integrated tools such a room and facility management software, we can identify spaces that may be underutilized or overbooked. This includes gathering feedback from the post-customer surveys in identifying amenities and insight into what the space was used for.
 
 ## C3. Ethical Impact(s)/Issue(s)
-Privacy Concerns: The registration system's requires for personal information, including names, contact details, and potentially payment information, raises significant privacy concerns. Users may feel uneasy about entrusting sensitive data to the system, especially given the increasing prevalence of data breaches and misuse.
+Privacy Concerns: The registration systems require personal information, including names, contact details, and potentially payment information, raises significant privacy concerns. Users may feel uneasy about entrusting sensitive data to the system, especially given the increasing prevalence of data breaches and misuse.
 
 Access: The registration system's complexity or lack of accessibility features may pose significant barriers for individuals with disabilities or limited technological proficiency, hindering their ability to use the system effectively. Additionally, socio-economic factors such as limited internet access or language barriers could further exacerbate difficulties in accessing the system for certain demographics.
 
