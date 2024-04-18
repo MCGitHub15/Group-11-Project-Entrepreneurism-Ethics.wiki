@@ -29,8 +29,8 @@ Allow for members to book rooms and/or spaces for a certain period of time. Impl
 
 ## C2. Metrics
 1. Streamline Event Management
-* Achieve a 90% satisfaction rate from event organizers.
-* Reduce event planning time by 20% through better coordination.
+
+For the goal of streamlining event management, ClubHub LLC would like 90% of the event organizers to be satisfied with their respective service of event registration. This is another criterion for the good level of effectiveness and efficiency of the system and its integrated tools, such as scheduling, tasks, and budget management. The company further targets reducing the time by a fifth that people spend on event planning; this is due to improved coordination and automation capabilities presented by the software to ensure more attention is directed toward quality rather than logistics of the event. 
 
 2. Improve Communication with Members
 * Achieve a 60% increase in emails being open.
