@@ -41,24 +41,24 @@ To improve communication with our members, we would like to achieve a 60% increa
 
 3. Improve Facility Utilization
 
-For the goal of improving facility utilization, ClubHub LLC would like to achieve a 25% or more increase in utilization of facilities. Using integrated tools such a room and facility management software, we can identify spaces that may be underutilized or overbooked. This includes gathering feedback from the post-customer surveys in identifying amenities and insight into what the space was used for.
+For the goal of improving facility utilization, ClubHub LLC would like to achieve a 25% or more increase in the utilization of facilities. Using integrated tools such as room and facility management software, we can identify spaces that may be underutilized or overbooked. This includes gathering feedback from the post-customer surveys in identifying amenities and insight into what the space was used for.
 
 ## C3. Ethical Impact(s)/Issue(s)
-Privacy Concerns: The registration systems require personal information, including names, contact details, and potentially payment information, raises significant privacy concerns. Users may feel uneasy about entrusting sensitive data to the system, especially given the increasing prevalence of data breaches and misuse.
+Privacy Concerns: The registration systems require personal information, including names, contact details, and potentially payment information, which raises significant privacy concerns. Users may feel uneasy about entrusting sensitive data to the system, especially given the increasing prevalence of data breaches and misuse.
 
 Access: The registration system's complexity or lack of accessibility features may pose significant barriers for individuals with disabilities or limited technological proficiency, hindering their ability to use the system effectively. Additionally, socio-economic factors such as limited internet access or language barriers could further exacerbate difficulties in accessing the system for certain demographics.
 
-Privacy and Consent: sending newsletters and notifications requires the use of member's contact information, there has to be consent in order to send. They could report the newsletters and notifications as spam, and could loss important information if we use their contact information without asking for consent.
+Privacy and Consent: Sending newsletters and notifications requires the use of member's contact information, there has to be consent in order to send. They could report the newsletters and notifications as spam and could lose important information if we use their contact information without asking for consent.
 
-information Accuracy: Ensuring the accuracy of information sent to members is crucial for maintaining trust and credibility. Outdated or inaccurate information can lead to confusion, frustration, and a loss of confidence in the company.
+Information Accuracy: Ensuring the accuracy of information sent to members is crucial for maintaining trust and credibility. Outdated or inaccurate information can lead to confusion, frustration, and a loss of confidence in the company.
 
-Inclusivity: some members might have disabilities or there is a language barriers. which can make it hard for them to understand or communicate. Can't participate and engage with the company. There is not accessibility features like language translation, captioning, screen readers.
+Inclusivity: Some members might have disabilities or if there are language barriers that can make it hard for them to understand or communicate. Leading some to be unable to participate and engage with the company. It includes accessibility features like language translation, captioning, and screen readers.
 
-Unfair Access: There might be favoritism or bias when booking a room or space allocation. They might not be equitable booking process because of favoritism or bias in room/space allocation. They is not a clear criteria/procedures for booking no fairness or equal opportunity for all members.
+Unfair Access: There might be favoritism or bias when booking a room or space allocation. They might not be an equitable booking process because of favoritism or bias in room/space allocation. There are no clear criteria/procedures for booking no fairness or equal opportunity for all members.
 
-Resource Allocation: Resource allocation conflicts and unfair treatment can arise when there is ambiguity or lack of clarity in the process for requesting utilities or rentals. If there is no transparent guidelines and  protocols for resource allocation, there will be conflicts. If there is no feedback mechanisms we can't identify any instances of unfair treatment, there will be no time for a resolution.
+Resource Allocation: Resource allocation conflicts and unfair treatment can arise when there is ambiguity or lack of clarity in the process of requesting utilities or rentals. If there are no transparent guidelines and protocols for resource allocation, there will be conflicts. If there are no feedback mechanisms we can't identify any instances of unfair treatment, and there will be no time for a resolution.
 
-Environmental Impact: Neglecting to minimize energy consumption and effectively manage waste contributes significantly to our ecological footprint, exacerbating environmental degradation. Not having a sustainable practices like energy-efficient technologies and waste reduction strategies can negative impacts the environment.
+Environmental Impact: Neglecting to minimize energy consumption and effectively manage waste contributes significantly to our ecological footprint, exacerbating environmental degradation. Not having sustainable practices like energy-efficient technologies and waste reduction strategies can negatively impact the environment.
 
 ## C4. Ethical Safeguards
 Privacy concern:
