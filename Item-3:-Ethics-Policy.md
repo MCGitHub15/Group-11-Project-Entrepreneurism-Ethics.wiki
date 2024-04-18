@@ -15,13 +15,13 @@ Innovation and Improvement: We will continue to develop new ways and procedures 
 <img src="https://github.com/MCGitHub15/Group-11-Project-Entrepreneurism-Ethics/blob/main/trist.jpeg" width="150" height="150">
 
 
-Tristan Harris has become rather notorious for his loud critique of how tech industries are playing with human psychology, particularly social media networks. Tristan Harris is a former design ethicist at Google and co-founder of the Center for Humane Technology, realigning technology with humanity. Tristan Harris would bring a ton of knowledge and experience regarding the ethical design in tech world to ClubHub. The insight—that his expertise in understanding the impact of technology on human behavior and society would guide our efforts in creating a platform that enhances user experiences without compromising ethical standards or manipulative practices.
+Tristan Harris has become rather notorious for his loud critique of how tech industries are playing with human psychology, particularly social media networks. Tristan Harris is a former design ethicist at Google and co-founder of the Center for Humane Technology, realigning technology with humanity. Tristan Harris would bring a ton of knowledge and experience regarding ethical design in the tech world to ClubHub. The insight—that his expertise in understanding the impact of technology on human behavior and society would guide our efforts in creating a platform that enhances user experiences without compromising ethical standards or manipulative practices.
 
 **2. Joy Buolamwini**
 
 <img src="https://github.com/MCGitHub15/Group-11-Project-Entrepreneurism-Ethics/blob/main/Joy.jpeg" width="150" height="150">
 
-Joy Buolamwini is a Ghanaian-American computer scientist and digital activist based at the MIT Media Lab. She is an advocate for bias-free algorithms and founder of the Algorithmic Justice League, which has the goal of focusing on bias in algorithms and, in particular, the type of algorithms that face detection software uses. Vast experience of Joy in AI Ethics, with special reference to her research in the area of social implications of algorithmic bias, shall bring a lot of value to ClubHub in our struggle with deploying fair and unbiased algorithms. This would, in fact, further cement our surety of staying on track to help our technological solutions remain within the domain of principles of justice and equity.
+Joy Buolamwini is a Ghanaian-American computer scientist and digital activist based at the MIT Media Lab. She is an advocate for bias-free algorithms and founder of the Algorithmic Justice League, which has the goal of focusing on bias in algorithms and, in particular, the type of algorithms that face detection software uses. The vast experience of Joy in AI Ethics, with special reference to her research in the area of social implications of algorithmic bias, shall bring a lot of value to ClubHub in our struggle with deploying fair and unbiased algorithms. This would, in fact, further cement our surety of staying on track to help our technological solutions remain within the domain of principles of justice and equity.
 
 **3. Guy Kawasaki**
 
