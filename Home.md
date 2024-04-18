@@ -1,10 +1,14 @@
-Welcome to the Group-11-Project-Project-Entrepreneurism-Ethics wiki!<br>
-By:<br>
+Welcome to the Group 11's Project Entrepreneurism-Ethics wiki!
+
+By:
+
 * Aaron Casas
 * Jiacheng Liang 
 * Hasibullah Ayoubi
 * Mathew Vincent Carreon
+
 ***
+
 **Click on the following below to see the pages:**
 
 * [Item 1: Ethical Business Plan](https://github.com/MCGitHub15/Group-11-Project-Entrepreneurism-Ethics/wiki/Item-1:-Ethical-Business-Plan)
