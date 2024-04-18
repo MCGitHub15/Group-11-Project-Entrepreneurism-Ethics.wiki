@@ -18,13 +18,16 @@ As we embark on this journey, two key questions guide our startup's choices:
 
 
 ## C1. OKRs
-1. Streamline Event Management:<br>
+1. Streamline Event Management:
+
 Implement an event registration system that automates check-in and event handling. This includes building software that has built-in tools such as scheduling, tasks, and calendars. These tools include data and analytics that can handle spending and budgeting when making these events. Some advantages may include customization such as social media and email integration.  
 
-2. Improve Communication with Members:<br>
+2. Improve Communication with Members:
+
 By streamlining event management, our software can create a weekly, bi-weekly, or monthly newsletter of upcoming events and/or activities from a club. Not only can emails be sent out to registered members, with social media integration. With social media integration, when the event goes live and looking for members, it can create a post for you about the event. For advanced users, it can handle the brand's landing page including the event logo and landing page to sign up. When events or activities are created, allow leaders of clubs to notify members.
 
-3. Improve Facility Utilization:<br>
+3. Improve Facility Utilization:
+
 Allow for members to book rooms and/or spaces for a certain period of time. Implementation of an automatized booking system so members, organizers, hosts, and guests are able to rooms or spaces during specific time slots. To book a facility, we are required to ask for the location, data, and time of the reservation. Along with facility utilization, we will be sending out periodic surveys to members to gather feedback on utilizes and amenities when on-site. This will happen after their visit to one of our facilities or a day after the visit. This will help us better understand member and quest preferences, complaints, issues, and suggestions. By utilizing this data, ClubHub LLC. can use this as a guide to improving and enhancing member satisfaction. When in one of our facilities, we allow members to request utilities, when possible, for loans or rentals. Members should be given the option to request utilities such as equipment, tools, or other resources when needed. This helps users streamline the loans or rentals during their stay to ensure that utilities are properly given and returned. 
 
 ## C2. Metrics
@@ -37,6 +40,7 @@ For the goal of streamlining event management, ClubHub LLC would like 90% of the
 To improve communication with our members, we would like to achieve a 60% increase in emails being opened by members and organizers. These emails range will from newsletters, event invitations, and regular feedback forms. To achieve this, we will create appealing subject lines that are clear concise tailored to consumers, and send out weekly or monthly emails. Email marketing software will be used to implement images, graphics, videos, and call-to-action buttons such as Register, Learn More, and Provide Feedback to achieve an additional 25% increase in user activity.
 
 3. Improve Facility Utilization
+
 For the goal of improving facility utilization, ClubHub LLC would like to achieve a 25% or more increase in utilization of facilities. Using integrated tools such a room and facility management software, we can identify spaces that may be underutilized or overbooked. This includes gathering feedback from the post-customer surveys in identifying amenities and insight into what the space was used for.
 
 ## C3. Ethical Impact(s)/Issue(s)
