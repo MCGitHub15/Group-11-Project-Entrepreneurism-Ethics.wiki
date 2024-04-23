@@ -20,7 +20,7 @@ As we embark on this journey, two key questions guide our startup's choices:
 ## C1. OKRs
 1. Streamline Event Management:
 
-ClubHub LLC aims to reduce event registration processing time by 50% by Q4 2024. This helps focus on providing the best user experience for both organizers and attendees by automatically handling of management, tasks, and scheduling. By providing this service, we hope that our users are more engaged to interacted with our platform's organizers and their community. For our organizers, we hope that the platform is intuitive and easily accessible and editable through various templates and guides.
+ClubHub LLC aims to reduce event registration processing time by 50% by Q4 2024. This helps focus on providing the best user experience for both organizers and attendees by automatically handling management, tasks, and scheduling. By providing this service, we hope that our users are more engaged to interacted with our platform's organizers and their community. For our organizers, we hope that the platform is intuitive and easily accessible and editable through various templates and guides.
 
 2. Improve Communication with Members:
 
@@ -33,15 +33,15 @@ ClubHub LLC aims to achieve a 25% or more increase in member books of facilities
 ## C2. Metrics
 1. Streamline Event Management
 
-For the goal of streamlining event management, ClubHub LLC would like 90% of the event organizers to be satisfied with their respective service of event registration. This is another criterion for the good level of effectiveness and efficiency of the system and its integrated tools, such as scheduling, tasks, and budget management. The company further targets reducing the time by a fifth that people spend on event planning; this is due to improved coordination and automation capabilities presented by the software to ensure more attention is directed toward quality rather than logistics of the event. 
+For the goal of streamlining event management, ClubHub LLC would like 90% of the event organizers to be satisfied with their respective service of event registration. This is another criterion for the good level of effectiveness and efficiency of the system and its integrated tools, such as scheduling, tasks, and budget management. The company further targets reducing the time by a fifth that people spend on event planning; this is due to improved coordination and automation capabilities presented by the software to ensure more attention is directed toward quality rather than logistics of the event. These will be tracked through metrics such as the time spend on the website and application, the amount of time it took to get the event posted, and how long it took for customers to register for the event. 
 
 2. Improve Communication with Members
 
-To improve communication with our members, we would like to achieve a 60% increase in emails being opened by members and organizers. These emails range will from newsletters, event invitations, and regular feedback forms. To achieve this, we will create appealing subject lines that are clear concise tailored to consumers and send out weekly or monthly emails. Email marketing software will be used to implement images, graphics, videos, and call-to-action buttons such as Register, Learn More, and Provide Feedback to achieve an additional 25% increase in user activity.
+To improve communication with our members we will send out emails such as newsletters, event invitations, and regular feedback forms of their visit or experience of our service. To achieve this, we will be measuring the amount of opens and clicks, interactions with the website and application, and tailor to customers based on their interests. Within the emails, there are trackers to check for user engagement including buttons and videos that will be used to track how many people take action to register for an organization's events. 
 
 3. Improve Facility Utilization
 
-For the goal of improving facility utilization, ClubHub LLC would like to achieve a 25% or more increase in the utilization of facilities. Using integrated tools such as room and facility management software, we can identify spaces that may be underutilized or overbooked. This includes gathering feedback from the post-customer surveys in identifying amenities and insights into what the space was used for.
+For the goal of improving facility utilization, ClubHub LLC would like to achieve a 25% or more increase in the utilization of facilities. Using integrated tools such as room and facility management software, we can identify spaces that may be underutilized or overbooked. This includes gathering feedback from the post-customer surveys in identifying amenities and insights into what the space was used for and the ease of use. In addition, equipment will have time and utilization logs on when they have been used and the duration of time.
 
 ## C3. Ethical Impact(s)/Issue(s)
 Privacy Concerns: The registration systems require personal information, including names, contact details, and potentially payment information, which raises significant privacy concerns. Users may feel uneasy about entrusting sensitive data to the system, especially given the increasing prevalence of data breaches and misuse.
