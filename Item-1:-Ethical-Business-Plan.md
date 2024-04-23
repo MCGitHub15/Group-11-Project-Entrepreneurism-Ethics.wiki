@@ -71,7 +71,7 @@ ClubHub LLC. will set up department of support to provide help when someone has 
 
 Privacy and consent:
 
-ClubHub LLC. will get confirmation and allowance before taking action to user and member. We will inform users what's kind of information are collected and used, make the whole data collecting process transparent. Set a button or function to allow user refuse or stop data collection whenever. In addition to respect user and member's preferences, allow users to set their preferred information types and send notification of these information to them. Set options to allow them to stop received information and communication they do not like. We will also follow any communications laws such as the GDPR as instructed by our users in the EU. 
+ClubHub LLC. will get confirmation before using member data. We will inform users what's kind of information we are collecting and using, make the whole data collecting process transparent. Set a button or function to allow user refuse or stop data collection whenever. In addition to respect user and member's preferences, allow users to set their preferred information types and send notification of these information to them. Set options to allow them to stop received information and communication they do not like. We will also follow any communications laws such as the GDPR as instructed by our users in the EU. 
 
 Information Accuracy:
 
@@ -83,7 +83,7 @@ ClubHub LLC. is dedicated to creating Product Language Internationalization init
 
 Unfair Access:
 
-ClubHub LLC. will implement transparent booking system, consider fairness in priority, to avoid bias and favoritism, make sure each user can have equal access to available resource. Let users to know the whole process of booking. When booking, send notification of booking status to users. Train staff whose duty is allocating room and resources, to avoid unfair allocation. Set a position of staff to monitor the book process, find and adjust unfair allocation. In addition to set up a function allowing user and member to report unfair allocation. A separate department will be made to process these reports, punish staff members who condone unfair allocation. Allow users who experienced unfair treatment or allocation to request compensation.
+ClubHub LLC. will implement transparent booking system, consider fairness in priority, to avoid bias and favoritism, make sure each user can have equal access to available resource. Let users know the whole process of booking. When booking, send notification of booking status to users. Train staff whose duty is allocating room and resources, to avoid unfair allocation. Set a position of staff to monitor the booking process, find and adjust unfair allocation. In addition to set up a function allowing user and member to report unfair allocation. A separate department will be made to process these reports, punish staff members who condone unfair allocation. Allow users who experienced unfair treatment or allocation to request compensation.
 
 Resource Allocation:
 
