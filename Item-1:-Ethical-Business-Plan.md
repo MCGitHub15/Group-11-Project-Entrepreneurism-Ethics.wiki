@@ -18,77 +18,77 @@ As we embark on this journey, two key questions guide our startup's choices:
 
 
 ## C1. OKRs
-1. Streamline Event Management:
+1. **Streamline Event Management:**
 
 ClubHub LLC aims to reduce event registration processing time by 50% by Q4 2024. This helps focus on providing the best user experience for both organizers and attendees by automatically handling management, tasks, and scheduling. By providing this service, we hope that our users are more engaged to interacted with our platform's organizers and their community. For our organizers, we hope that the platform is intuitive and easily accessible and editable through various templates and guides.
 
-2. Improve Communication with Members:
+2. **Improve Communication with Members:**
 
 ClubHub LLC aims to achieve a 60% increase in emails notifications being opened by members and organizers by Q4 2024. It includes an increase of member registration for events and user activity though newsletters by 25% by Q1 2025. We hope that in addition to this, social media integration will be added to notify existing members and potential clients of upcoming events. We hope that it allows for organizers to strengthens and build upon the communities that ClubHub LLC hosts. 
 
-3. Improve Facility Utilization:
+3. **Improve Facility Utilization:**
 
 ClubHub LLC aims to achieve a 25% or more increase in member books of facilities by Q3 2025. We will used this a focal point in track what room(s) and spaces are being used. In addition, we will be identified how and what the space or room(s) were used for to better improve guest experience. Besides facility utilization, we hope that there is an increase 15% of equipment rentals along with member bookings by Q4 2025. This focus will allow us to determine possible new amenities and additions to our facilities. 
 
 ## C2. Metrics
-1. Streamline Event Management
+1. **Streamline Event Management**
 
 For the goal of streamlining event management, ClubHub LLC would like 90% of the event organizers to be satisfied with their respective service of event registration. This is another criterion for the good level of effectiveness and efficiency of the system and its integrated tools, such as scheduling, tasks, and budget management. The company further targets reducing the time by a fifth that people spend on event planning; this is due to improved coordination and automation capabilities presented by the software to ensure more attention is directed toward quality rather than logistics of the event. These will be tracked through metrics such as the time spend on the website and application, the amount of time it took to get the event posted, and how long it took for customers to register for the event. 
 
-2. Improve Communication with Members
+2. **Improve Communication with Members**
 
 To improve communication with our members we will send out emails such as newsletters, event invitations, and regular feedback forms of their visit or experience of our service. To achieve this, we will be measuring the amount of opens and clicks, interactions with the website and application, and tailor to customers based on their interests. Within the emails, there are trackers to check for user engagement including buttons and videos that will be used to track how many people take action to register for an organization's events. 
 
-3. Improve Facility Utilization
+3. **Improve Facility Utilization**
 
-For the goal of improving facility utilization, ClubHub LLC would like to achieve a 25% or more increase in the utilization of facilities. Using integrated tools such as room and facility management software, we can identify spaces that may be underutilized or overbooked. This includes gathering feedback from the post-customer surveys in identifying amenities and insights into what the space was used for and the ease of use. In addition, equipment will have time and utilization logs on when they have been used and the duration of time.
+For the goal of improving facility utilization, ClubHub LLC would like to achieve a 25% or more increase in the utilization of facilities. Using integrated tools such as room and facility management software, we can identify spaces that may be underutilized or overbooked. This includes gathering feedback from the post-customer surveys in identifying amenities and insights into what the space was used for and the ease of use. In addition, equipment will have time and utilization logs on what they were being used for and the duration of time.
 
 ## C3. Ethical Impact(s)/Issue(s)
-Privacy Concerns: The registration systems require personal information, including names, contact details, and potentially payment information, which raises significant privacy concerns. Users may feel uneasy about entrusting sensitive data to the system, especially given the increasing prevalence of data breaches and misuse.
+**Privacy Concerns:** The registration systems require personal information, including names, contact details, and potentially payment information, which raises significant privacy concerns. Users may feel uneasy about entrusting sensitive data to the system, especially given the increasing prevalence of data breaches and misuse.
 
-Access: The registration system's complexity or lack of accessibility features may pose significant barriers for individuals with disabilities or limited technological proficiency, hindering their ability to use the system effectively. Additionally, socio-economic factors such as limited internet access or language barriers could further exacerbate difficulties in accessing the system for certain demographics.
+**Access:** The registration system's complexity or lack of accessibility features may pose significant barriers for individuals with disabilities or limited technological proficiency, hindering their ability to use the system effectively. Additionally, socio-economic factors such as limited internet access or language barriers could further exacerbate difficulties in accessing the system for certain demographics.
 
-Privacy and Consent: Sending newsletters and notifications requires the use of member's contact information, there has to be consent in order to send. They could report the newsletters and notifications as spam and could lose important information if we use their contact information without asking for consent.
+**Privacy and Consent:** Sending newsletters and notifications requires the use of member's contact information, there has to be consent in order to send. They could report the newsletters and notifications as spam and could lose important information if we use their contact information without asking for consent.
 
-Information Accuracy: Ensuring the accuracy of information sent to members is crucial for maintaining trust and credibility. Outdated or inaccurate information can lead to confusion, frustration, and a loss of confidence in the company.
+**Information Accuracy:** Ensuring the accuracy of information sent to members is crucial for maintaining trust and credibility. Outdated or inaccurate information can lead to confusion, frustration, and a loss of confidence in the company.
 
-Inclusivity: Some members might have disabilities or if there are language barriers that can make it hard for them to understand or communicate. Leading some to be unable to participate and engage with the company. It includes accessibility features like language translation, captioning, and screen readers.
+**Inclusivity:** Some members might have disabilities or if there are language barriers that can make it hard for them to understand or communicate. Leading some to be unable to participate and engage with the company. It includes accessibility features like language translation, captioning, and screen readers.
 
-Unfair Access: There might be favoritism or bias when booking a room or space allocation. They might not be an equitable booking process because of favoritism or bias in room/space allocation. There are no clear criteria/procedures for booking no fairness or equal opportunity for all members.
+**Unfair Access:** There might be favoritism or bias when booking a room or space allocation. They might not be an equitable booking process because of favoritism or bias in room/space allocation. There are no clear criteria/procedures for booking no fairness or equal opportunity for all members.
 
-Resource Allocation: Resource allocation conflicts and unfair treatment can arise when there is ambiguity or lack of clarity in the process of requesting utilities or rentals. If there are no transparent guidelines and protocols for resource allocation, there will be conflicts. If there are no feedback mechanisms we can't identify any instances of unfair treatment, and there will be no time for a resolution.
+**Resource Allocation:** Resource allocation conflicts and unfair treatment can arise when there is ambiguity or lack of clarity in the process of requesting utilities or rentals. If there are no transparent guidelines and protocols for resource allocation, there will be conflicts. If there are no feedback mechanisms we can't identify any instances of unfair treatment, and there will be no time for a resolution.
 
-Environmental Impact: Neglecting to minimize energy consumption and effectively manage waste contributes significantly to our ecological footprint, exacerbating environmental degradation. Not having sustainable practices like energy-efficient technologies and waste reduction strategies can negatively impact the environment.
+**Environmental Impact:** Neglecting to minimize energy consumption and effectively manage waste contributes significantly to our ecological footprint, exacerbating environmental degradation. Not having sustainable practices like energy-efficient technologies and waste reduction strategies can negatively impact the environment.
 
 ## C4. Ethical Safeguards
-Privacy concern:
+**Privacy concern:**
 
 ClubHub LLC. will address privacy concerns by implementing data encryption protocols to make sure the security of personal information in the transmission and storage process. Including implementation of end-to-end encryption for all digital communications and data storage to secure personal and sensitive information against unauthorized access and breaches. To create authentication and access mechanisms to make only authorized person can access specific data. Create role-based access controls that strictly define what data can be accessed based on the user's permissions within the organization. We will provide guidelines to teach users and members how to correctly protect their data. We will regularly remind users to check their account's status and safety assessment. During routine checks, we will regularly check and adjust access privileges as necessary to keep security tight and prevent data leakage.
 
-Access:
+**Access:**
 
 ClubHub LLC. will set up department of support to provide help when someone has any problem and cannot access the system. User can contact this supporting department via multiple ways (phone, email, live chat). We will regularly train the staff of this department to enhance the help process. At the core of our systems is to design the registration system with accessibility in mind, following WCAG (Web Content Accessibility Guidelines) standards to ensure usability for individuals with disabilities. In addition, ClubHub LLC. will provide guidelines to help users and members how to register account, navigate and use the function of system. Set a link of help about registration on the main page.
 
-Privacy and consent:
+**Privacy and consent:**
 
 ClubHub LLC. will get confirmation before using member data. We will inform users what's kind of information we are collecting and using, make the whole data collecting process transparent. Set a button or function to allow user refuse or stop data collection whenever. In addition to respect user and member's preferences, allow users to set their preferred information types and send notification of these information to them. Set options to allow them to stop received information and communication they do not like. We will also follow any communications laws such as the GDPR as instructed by our users in the EU. 
 
-Information Accuracy:
+**Information Accuracy:**
 
 ClubHub LLC. will establish quality controlling mechanisms to verify the accuracy and timeliness, make sure the information sent to user and member is accurate and latest by utilizing automated tools and human oversight. We will provide function for user and member to give us feedback about the inaccuracies and timeliness problem. Hold regular review meetings involving both users and staff to discuss feedback and develop action plans for continuous improvement. This includes collaborating with official and authoritative organization or enterprise to gain resource of data and information to avoid receive wrong or inaccurate information.
 
-Inclusivity:
+**Inclusivity:**
 
 ClubHub LLC. is dedicated to creating Product Language Internationalization initially, that user and member with different native language can freely use the system. Regularly maintain the function of internationalization and check the bug or inaccurate part. Make sure each translation is correct. Set the function to trace location of users (under the condition of user allowing), automatically switch the language according to user's geographical position. Regularly distribute questionnaires to get information from user and member about how's the experience and inclusivity. Analyze the questionnaire consequences to develop targeted enhancements in the system that cater to the needs of diverse user groups, including cultural modifications if necessary.
 
-Unfair Access:
+**Unfair Access:**
 
 ClubHub LLC. will implement transparent booking system, consider fairness in priority, to avoid bias and favoritism, make sure each user can have equal access to available resource. Let users know the whole process of booking. When booking, send notification of booking status to users. Train staff whose duty is allocating room and resources, to avoid unfair allocation. Set a position of staff to monitor the booking process, find and adjust unfair allocation. In addition to set up a function allowing user and member to report unfair allocation. A separate department will be made to process these reports, punish staff members who condone unfair allocation. Allow users who experienced unfair treatment or allocation to request compensation.
 
-Resource Allocation:
+**Resource Allocation:**
 
 ClubHub LLC. continues to develop clear policies and procedures for requesting utilities or rentals, ensuring transparency and fairness in allocation decisions. Publicize these policies widely to ensure all users are aware of how to request resources fairly and what to expect during the process. To provide training and guidance to staff responsible for resource allocation to prevent conflicts and promote equitable distribution. ClubHub LLC. will establish an appeals process for members to challenge allocation decisions and resolve disputes impartially.
 
-Environmental Impact:
+**Environmental Impact:**
 
 ClubHub LLC. believes in implementing energy-efficient practices and technologies to minimize energy consumption and reduce the organization's carbon footprint by using renewable energy sources where possible. We will take actions to implement waste management strategies such as recycling and composting to minimize waste generation and promote sustainability. In addition, to implement course to convince user and member to protect environment and participate activities relevant protecting environment. Participate in environmental conservation activities, such as clean-up drives or tree planting events. By set a position of staff to monitor the condition of resource usage, find behavior of wasting and stop it. We will be warning members who waste the resource or commit acts that are detrimental to the environment.
