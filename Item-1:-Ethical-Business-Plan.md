@@ -37,7 +37,7 @@ For the goal of streamlining event management, ClubHub LLC would like 90% of the
 
 2. **Improve Communication with Members**
 
-To improve communication with our members we will send out emails such as newsletters, event invitations, and regular feedback forms of their visit or experience of our service. To achieve this, we will be measuring the amount of opens and clicks, interactions with the website and application, and tailor to customers based on their interests. Within the emails, there are trackers to check for user engagement including buttons and videos that will be used to track how many people take action to register for an organization's events. 
+To improve communication with our members ClubHub LLC will send out emails such as newsletters, event invitations, and regular feedback forms of their visit or experience of our service. To achieve this, we will be measuring the amount of opens and clicks, interactions with the website and application, and tailor to customers based on their interests and needs. Within the emails, there are trackers to check for user engagement including buttons and videos that will be used to track how many people take action to register for an organization's events. 
 
 3. **Improve Facility Utilization**
 
