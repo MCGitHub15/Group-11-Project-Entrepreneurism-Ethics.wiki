@@ -28,7 +28,7 @@ ClubHub LLC aims to achieve a 60% increase in emails notifications being opened 
 
 3. **Improve Facility Utilization:**
 
-ClubHub LLC aims to achieve a 25% or more increase in member books of facilities by Q3 2025. We will used this a focal point in track what room(s) and spaces are being used. In addition, we will be identifying the occupancy, number of booked hours for a specific period, and energy utilization. Besides facility utilization, we hope that there is an increase 15% of equipment rentals along with member bookings by Q4 2025. This focus will allow us to determine possible new amenities and additions to our facilities. 
+ClubHub LLC aims to achieve a 25% or more increase in member books of facilities by Q3 of 2025. We will use this a focal point to track what room(s) and spaces are being used. In addition, we will be identifying the occupancy, number of booked hours for a specific period, and energy utilization. Besides facility utilization, we hope that there is an increase of 15%  in equipment rentals along with member bookings by Q4 of 2025. This focus will allow us to determine possible new amenities and additions to our facilities.
 
 ## C2. Metrics
 1. **Streamline Event Management**
